@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "京都寺町 鯛めし槇｜錦市場 極上の海鮮丼",
+    "weeklyHours": {
+      "日曜日の営業時間": "11:30-16:00, 17:30-21:00",
+      "月曜日の営業時間": "11:30-16:00, 17:30-20:00",
+      "火曜日の営業時間": "11:30-16:00, 17:30-20:00",
+      "水曜日の営業時間": "11:30-16:00, 17:30-20:00",
+      "木曜日の営業時間": "11:30-16:00, 17:30-20:00",
+      "金曜日の営業時間": "11:30-16:00, 17:30-21:00",
+      "土曜日の営業時間": "11:30-16:00, 17:30-21:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=8086065349473790007"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=8086065349473790007",
+    "https://www.hotpepper.jp/strJ004493366/",
+    "https://tabelog.com/kyoto/A2601/A260201/26039745/",
+    "https://taimeshi-maki.com/"
+  ],
+  "photoSource": {
+    "folder": "1Jk-cVzZwRaD1zuLdFuJYYzlYSYlv0dur",
+    "hero": {
+      "driveId": "1cdhYEQkzOsNR211wY8ytdfL4VvmwBX4Y",
+      "title": "LINE_ALBUM_鯛めし 寺町_260612_8.jpg",
+      "width": 1400,
+      "height": 1050
+    },
+    "detail": {
+      "driveId": "19uNqJWEvBNBaVxs4NHwHecWfEARwmFoL",
+      "title": "LINE_ALBUM_鯛めし 寺町_260612_7.jpg",
+      "width": 1400,
+      "height": 1050
+    }
+  },
+  "omissions": [
+    "公式グループの11:30〜20:00通し営業、商店街情報の火曜定休と現行予約媒体の日中休憩あり・不定休が相違。Google確認で時間を最終決定。",
+    "公式サイト掲載の6600円/16500円コースは高瀬川本店のため転記しない。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
